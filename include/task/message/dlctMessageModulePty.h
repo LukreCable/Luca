@@ -1,0 +1,13 @@
+/*
+ * dlctMessageModulePty.h
+ *
+ *  Created on: 27 ott 2025
+ *      Author: acmap
+ */
+
+#ifndef INCLUDE_TASK_MESSAGE_DLCTMESSAGEMODULEPTY_H_
+#define INCLUDE_TASK_MESSAGE_DLCTMESSAGEMODULEPTY_H_
+
+
+
+#endif /* INCLUDE_TASK_MESSAGE_DLCTMESSAGEMODULEPTY_H_ */

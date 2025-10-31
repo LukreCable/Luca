@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- File di configurazione della Dynamic Link Control Task -->
+
+<DLCTConfig>
+    <!-- Definizione dell'Interfaccia Ethernet di scambio tra Actuator e Meter -->
+    <ETHInterface>ethU3</ETHInterface>
+
+    <!-- Numero porta del Ponte Remoto -->
+    <RemoteIpPort>12345</RemoteIpPort>
+
+    <!-- Numero porta del Ponte Locale -->
+    <LocalIpPort>12346</LocalIpPort>
+
+	<!-- Measurement Timeout. In caso non vengano ricevute misure dal Peer in questo periodo, verra' generata in Locale una misura "pessima" -->
+    <!-- Tipo: secondi -->
+    <!-- Range: [1 - 8] -->
+    <!-- Step: 1 -->
+    <!-- Default: 5 -->
+	<RemoteMeasurementTimeout>5</RemoteMeasurementTimeout>
+	
+    <!-- Potenza massima del trasmettitore -->
+    <!-- Tipo: dBm -->
+    <!-- Range: [37 - 12] -->
+    <!-- Step: 0.25 dB -->
+    <!-- Default: 37 -->
+    <MaximumTxPower>37</MaximumTxPower>
+
+    <!-- Massima attenuazione di potenza possibile -->.
+    <!-- Tipo: dB -->
+    <!-- Range [0 - 25] -->
+    <!-- Step 0.25 dB -->
+    <!-- Default: 25 -->
+    <MaximumAttenuationStep>25</MaximumAttenuationStep>
+
+    <!-- Massima attenuazione per singolo comando al TX. -->
+    <!-- Tipo: dB -->
+    <!-- Range [1 - 25] -->
+    <!-- Step 0.25 dB -->
+    <!-- Default: 25 -->
+    <MaximumAttenuationStepPerCommand>25</MaximumAttenuationStepPerCommand>
+
+    <!-- Flag di abilitazione del controllo fine di potenza. Se abilitato
+         l'algoritmo cerca di mantenere costante il SNR della modulazione
+         corrente sul target -->
+    <!-- Range [true - false] -->
+    <!-- Default: true -->
+    <IsAPCFineTuningEnabled>true</IsAPCFineTuningEnabled>
+
+    <!-- Tipo di misurazione di potenza di uscita -->
+    <!-- Se True: Potenza Media; Se False: Potenza di Picco -->
+    <!-- Range [true - false] -->
+    <!-- Default: true -->
+    <IsAverageTxPower>true</IsAverageTxPower>
+
+    <!-- Profondita` della finestra mobile per il calcolo dello SNR medio in Locale. Piu' e' alto il valore piu' saranno assorbiti gli spike di Misura -->
+    <!-- Range [1 - 32] -->
+    <!-- Step 1 -->
+    <!-- Default: 1 -->
+    <LocalNAlfa>1</LocalNAlfa>
+
+    <!-- Profondita` della finestra mobile per il calcolo dello SNR medio delle misure ricevute dal Peer. Piu' e' alto il valore piu' saranno assorbiti gli spike di Misura -->
+    <!-- Range [1 - 32] -->
+    <!-- Step 1 -->
+    <!-- Default: 1 -->
+    <RemoteNAlfa>1</RemoteNAlfa> 
+    
+    <!-- Main Loop Select Timeout --> 
+    <!-- MainLoopSelectTimeout_Normal: Durante l'attivitia' normale questo sara' il Timeout della Select se non ci saranno eventi -->  
+    <!-- Tipo: Secondi -->
+    <!-- Range [2 - 10] -->
+    <!-- Step 1 -->
+    <!-- Default: 2 -->
+    <MainLoopSelectTimeout_Normal>2</MainLoopSelectTimeout_Normal>
+    
+    <!-- MainLoopSelectTimeout_Abnormal: Durante problemi questo sara' il Timeout della Select se non ci saranno eventi -->  
+    <!-- Tipo: Secondi -->
+    <!-- Range [2 - 10] -->
+    <!-- Step 1 -->
+    <!-- Default: 3 -->
+    <MainLoopSelectTimeout_Abnormal>3</MainLoopSelectTimeout_Abnormal>
+    
+</DLCTConfig>

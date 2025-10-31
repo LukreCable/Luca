@@ -1,0 +1,13 @@
+/*
+ * dlctACMAPCModuleResultPty.h
+ *
+ *  Created on: 22 ott 2025
+ *      Author: acmap
+ */
+
+#ifndef INCLUDE_TASK_ACMAPC_DLCTACMAPCMODULERESULTPTY_H_
+#define INCLUDE_TASK_ACMAPC_DLCTACMAPCMODULERESULTPTY_H_
+
+void dlctACMAPCModuleResultFactory(DLCT_ACMAPC_MODULE_DATABASE *dlctACMAPCModuleDataBasePtr, TIME_LOG_DIFFERENCE *timeLogDifference);
+
+#endif /* INCLUDE_TASK_ACMAPC_DLCTACMAPCMODULERESULTPTY_H_ */

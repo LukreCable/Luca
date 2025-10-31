@@ -1,0 +1,13 @@
+/*
+ * dlctACMAPCMeanModule.h
+ *
+ *  Created on: 28 ott 2025
+ *      Author: acmap
+ */
+
+#ifndef INCLUDE_TASK_ACMAPC_DLCTACMAPCMEANMODULE_H_
+#define INCLUDE_TASK_ACMAPC_DLCTACMAPCMEANMODULE_H_
+
+
+
+#endif /* INCLUDE_TASK_ACMAPC_DLCTACMAPCMEANMODULE_H_ */

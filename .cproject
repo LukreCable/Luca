@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 4.0.0?><cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+	<storageModule moduleId="org.eclipse.cdt.core.settings">
+		<cconfiguration id="cdt.managedbuild.config.gnu.cygwin.exe.debug.1644443336">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="cdt.managedbuild.config.gnu.cygwin.exe.debug.1644443336" moduleId="org.eclipse.cdt.core.settings" name="Debug">
+				<externalSettings/>
+				<extensions>
+					<extension id="org.eclipse.cdt.core.Cygwin_PE64" point="org.eclipse.cdt.core.BinaryParser"/>
+					<extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.CWDLocator" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactName="${ProjName}" buildArtefactType="org.eclipse.cdt.build.core.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildArtefactType=org.eclipse.cdt.build.core.buildArtefactType.exe,org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.debug" cleanCommand="rm -rf" description="" id="cdt.managedbuild.config.gnu.cygwin.exe.debug.1644443336" name="Debug" optionalBuildProperties="org.eclipse.cdt.docker.launcher.containerbuild.property.selectedvolumes=,org.eclipse.cdt.docker.launcher.containerbuild.property.volumes=" parent="cdt.managedbuild.config.gnu.cygwin.exe.debug">
+					<folderInfo id="cdt.managedbuild.config.gnu.cygwin.exe.debug.1644443336." name="/" resourcePath="">
+						<toolChain id="cdt.managedbuild.toolchain.gnu.cygwin.exe.debug.1131348094" name="Cygwin GCC" superClass="cdt.managedbuild.toolchain.gnu.cygwin.exe.debug">
+							<targetPlatform id="cdt.managedbuild.target.gnu.platform.cygwin.exe.debug.1318035290" name="Debug Platform" superClass="cdt.managedbuild.target.gnu.platform.cygwin.exe.debug"/>
+							<builder buildPath="${workspace_loc:/DynamicLinkControlTask}/Debug" id="cdt.managedbuild.target.gnu.builder.cygwin.exe.debug.1665040509" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="Gnu Make Builder" superClass="cdt.managedbuild.target.gnu.builder.cygwin.exe.debug"/>
+							<tool id="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.debug.1064850048" name="GCC Assembler" superClass="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.debug">
+								<inputType id="cdt.managedbuild.tool.gnu.assembler.input.217997132" superClass="cdt.managedbuild.tool.gnu.assembler.input"/>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.archiver.cygwin.base.481331851" name="GCC Archiver" superClass="cdt.managedbuild.tool.gnu.archiver.cygwin.base"/>
+							<tool id="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.1268117876" name="Cygwin C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug">
+								<option id="gnu.cpp.compiler.cygwin.exe.debug.option.optimization.level.832727483" name="Optimization Level" superClass="gnu.cpp.compiler.cygwin.exe.debug.option.optimization.level" useByScannerDiscovery="false" value="gnu.cpp.compiler.optimization.level.none" valueType="enumerated"/>
+								<option defaultValue="gnu.cpp.compiler.debugging.level.max" id="gnu.cpp.compiler.cygwin.exe.debug.option.debugging.level.2043432173" name="Debug Level" superClass="gnu.cpp.compiler.cygwin.exe.debug.option.debugging.level" useByScannerDiscovery="false" valueType="enumerated"/>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug.1005055351" name="Cygwin C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug">
+								<option defaultValue="gnu.c.optimization.level.none" id="gnu.c.compiler.cygwin.exe.debug.option.optimization.level.279036301" name="Optimization Level" superClass="gnu.c.compiler.cygwin.exe.debug.option.optimization.level" useByScannerDiscovery="false" valueType="enumerated"/>
+								<option defaultValue="gnu.c.debugging.level.max" id="gnu.c.compiler.cygwin.exe.debug.option.debugging.level.966182779" name="Debug Level" superClass="gnu.c.compiler.cygwin.exe.debug.option.debugging.level" useByScannerDiscovery="false" valueType="enumerated"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.2118397217" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" useByScannerDiscovery="false" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/host}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/target}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/acmapc}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/common}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/connection}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/controller}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/database}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/engine}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/fev}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/logging}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/main}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/test}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/timer}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/version}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/xmlreader}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/alarm}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/timelog}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/mailbox}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/message}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/ema}&quot;"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.preprocessor.def.symbols.494388093" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols" useByScannerDiscovery="false" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="DLCT_DEBUG"/>
+									<listOptionValue builtIn="false" value="USE_PRINTF"/>
+								</option>
+								<inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.cygwin.164956277" superClass="cdt.managedbuild.tool.gnu.c.compiler.input.cygwin"/>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.debug.818538022" name="Cygwin C Linker" superClass="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.debug">
+								<inputType id="cdt.managedbuild.tool.gnu.c.linker.input.1459073797" superClass="cdt.managedbuild.tool.gnu.c.linker.input">
+									<additionalInput kind="additionalinputdependency" paths="$(USER_OBJS)"/>
+									<additionalInput kind="additionalinput" paths="$(LIBS)"/>
+								</inputType>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.debug.1689544171" name="Cygwin C++ Linker" superClass="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.debug"/>
+						</toolChain>
+					</folderInfo>
+					<sourceEntries>
+						<entry excluding="dlctACMAPCAlgorithm.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+					</sourceEntries>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+		</cconfiguration>
+		<cconfiguration id="cdt.managedbuild.config.gnu.cygwin.exe.release.1835101014">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="cdt.managedbuild.config.gnu.cygwin.exe.release.1835101014" moduleId="org.eclipse.cdt.core.settings" name="Release">
+				<externalSettings/>
+				<extensions>
+					<extension id="org.eclipse.cdt.core.Cygwin_PE64" point="org.eclipse.cdt.core.BinaryParser"/>
+					<extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.CWDLocator" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactName="${ProjName}" buildArtefactType="org.eclipse.cdt.build.core.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildArtefactType=org.eclipse.cdt.build.core.buildArtefactType.exe,org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.release" cleanCommand="rm -rf" description="" id="cdt.managedbuild.config.gnu.cygwin.exe.release.1835101014" name="Release" optionalBuildProperties="" parent="cdt.managedbuild.config.gnu.cygwin.exe.release">
+					<folderInfo id="cdt.managedbuild.config.gnu.cygwin.exe.release.1835101014." name="/" resourcePath="">
+						<toolChain id="cdt.managedbuild.toolchain.gnu.cygwin.exe.release.1110165882" name="Cygwin GCC" superClass="cdt.managedbuild.toolchain.gnu.cygwin.exe.release">
+							<targetPlatform id="cdt.managedbuild.target.gnu.platform.cygwin.exe.release.370292271" name="Debug Platform" superClass="cdt.managedbuild.target.gnu.platform.cygwin.exe.release"/>
+							<builder buildPath="${workspace_loc:/DynamicLinkControlTask}/Release" id="cdt.managedbuild.target.gnu.builder.cygwin.exe.release.921503943" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="Gnu Make Builder" superClass="cdt.managedbuild.target.gnu.builder.cygwin.exe.release"/>
+							<tool id="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.release.726308017" name="GCC Assembler" superClass="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.release">
+								<inputType id="cdt.managedbuild.tool.gnu.assembler.input.1403854635" superClass="cdt.managedbuild.tool.gnu.assembler.input"/>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.archiver.cygwin.base.1569447157" name="GCC Archiver" superClass="cdt.managedbuild.tool.gnu.archiver.cygwin.base"/>
+							<tool id="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.release.1102184522" name="Cygwin C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.release">
+								<option id="gnu.cpp.compiler.cygwin.exe.release.option.optimization.level.312702578" name="Optimization Level" superClass="gnu.cpp.compiler.cygwin.exe.release.option.optimization.level" useByScannerDiscovery="false" value="gnu.cpp.compiler.optimization.level.most" valueType="enumerated"/>
+								<option defaultValue="gnu.cpp.compiler.debugging.level.none" id="gnu.cpp.compiler.cygwin.exe.release.option.debugging.level.1997912780" name="Debug Level" superClass="gnu.cpp.compiler.cygwin.exe.release.option.debugging.level" useByScannerDiscovery="false" valueType="enumerated"/>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.release.630170816" name="Cygwin C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.release">
+								<option defaultValue="gnu.c.optimization.level.most" id="gnu.c.compiler.cygwin.exe.release.option.optimization.level.1803231835" name="Optimization Level" superClass="gnu.c.compiler.cygwin.exe.release.option.optimization.level" useByScannerDiscovery="false" valueType="enumerated"/>
+								<option defaultValue="gnu.c.debugging.level.none" id="gnu.c.compiler.cygwin.exe.release.option.debugging.level.759247327" name="Debug Level" superClass="gnu.c.compiler.cygwin.exe.release.option.debugging.level" useByScannerDiscovery="false" valueType="enumerated"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.2111588836" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" useByScannerDiscovery="false" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/host}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/target}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/acmapc}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/common}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/connection}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/controller}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/database}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/engine}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/fev}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/logging}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/main}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/test}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/version}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/xmlreader}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/alarm}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/timelog}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/mailbox}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/message}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/DynamicLinkControlTask/include/task/ema}&quot;"/>
+								</option>
+								<inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.cygwin.1537254349" superClass="cdt.managedbuild.tool.gnu.c.compiler.input.cygwin"/>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.release.991877868" name="Cygwin C Linker" superClass="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.release">
+								<inputType id="cdt.managedbuild.tool.gnu.c.linker.input.304199031" superClass="cdt.managedbuild.tool.gnu.c.linker.input">
+									<additionalInput kind="additionalinputdependency" paths="$(USER_OBJS)"/>
+									<additionalInput kind="additionalinput" paths="$(LIBS)"/>
+								</inputType>
+							</tool>
+							<tool id="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.release.548972572" name="Cygwin C++ Linker" superClass="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.release"/>
+						</toolChain>
+					</folderInfo>
+					<sourceEntries>
+						<entry excluding="dlctACMAPCAlgorithm.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+					</sourceEntries>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+		</cconfiguration>
+	</storageModule>
+	<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+		<project id="DynamicLinkControlTask.cdt.managedbuild.target.gnu.cygwin.exe.1670271301" name="Executable" projectType="cdt.managedbuild.target.gnu.cygwin.exe"/>
+	</storageModule>
+	<storageModule moduleId="scannerConfiguration">
+		<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+		<scannerConfigBuildInfo instanceId="cdt.managedbuild.config.gnu.cygwin.exe.debug.1644443336;cdt.managedbuild.config.gnu.cygwin.exe.debug.1644443336.;cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug.1005055351;cdt.managedbuild.tool.gnu.c.compiler.input.cygwin.164956277">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+		</scannerConfigBuildInfo>
+		<scannerConfigBuildInfo instanceId="cdt.managedbuild.config.gnu.cygwin.exe.release.1835101014;cdt.managedbuild.config.gnu.cygwin.exe.release.1835101014.;cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.release.630170816;cdt.managedbuild.tool.gnu.c.compiler.input.cygwin.1537254349">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+		</scannerConfigBuildInfo>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders"/>
+	<storageModule moduleId="refreshScope" versionNumber="2">
+		<configuration configurationName="Debug">
+			<resource resourceType="PROJECT" workspacePath="/DynamicLinkControlTask"/>
+		</configuration>
+		<configuration configurationName="Release">
+			<resource resourceType="PROJECT" workspacePath="/DynamicLinkControlTask"/>
+		</configuration>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.make.core.buildtargets"/>
+</cproject>

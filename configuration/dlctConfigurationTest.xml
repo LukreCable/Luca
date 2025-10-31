@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- File di configurazione della Dynamic Link Control Task per Test -->
+
+<DLCTTestConfig>
+    <!-- Flag di abilitazione della modalita` di test -->
+    <IsTestEnabled>false</IsTestEnabled>
+
+    <!-- Flag di abilitazione della modalita` di test dove Meter e Actuator si parlano sullo stesso ponte radio -->
+    <IsTestOnTheSameIPAddress>false</IsTestOnTheSameIPAddress>
+
+    <!-- Indirizzo ip del Meter (DBA Struct NTIP: partnerPrivateIpAddress) -->
+    <NTIP__partnerPrivateIpAddress>127.0.0.1</NTIP__partnerPrivateIpAddress>
+
+    <!-- Indirizzo MAC del Meter (DBA Struct NTIP: Al Momento Non Presente sul DBA) -->
+    <MeterMacAddress>00:00:00:00:00:00</MeterMacAddress>
+
+    <!-- Indirizzo ip dell'Actuator (DBA Struct NTIP: staticPrivateIpAddress) -->
+    <NTIP__staticPrivateIpAddress>127.0.0.1</NTIP__staticPrivateIpAddress>
+
+    <!-- Indirizzo MAC dell'Actuator (DBA Struct NTIP: PrivateMacAddress) -->
+    <NTIP__privateMacAddress>00:00:00:00:00:00</NTIP__privateMacAddress>
+
+    <!-- Attuale attenuazione di potenza Tx espressa in dB (DBA Struct TXPH: powerAttValue) -->
+    <TXPH__powerAttValue>0</TXPH__powerAttValue>
+
+    <!-- Stato del PA [Acceso: 1 - Spento: 0] (DBA Struct TXPR: txStatus) -->
+    <TXPR__txStatus>1</TXPR__txStatus>
+
+    <!-- Attenuazione di potenza (espressa in dB) del comando da operatore (DBA Struct TXPR: powerAttenuation) -->
+    <TXPR__powerAttenuation>0</TXPR__powerAttenuation>
+
+    <!-- Modulazione del comando operatore (DBA Struct MDFM: modulType)
+         I valori Possibili sono:
+         QPSK 13/45:             66
+         QPSK_11_20_NrmF:        68
+         8_PSK_23_36_NrmF:       71
+         16_APSK_13_18_NrmF:     84
+         32_APSK_7_9_NrmF:       91
+         64_APSK_7_9_NrmF:       95
+         128_APSK_3_4_NrmF:      100
+         256_APSK_3_4_NrmF:      107
+    -->
+    <MDFM__modulType>68</MDFM__modulType>
+
+    <!-- Stati di Abilitazioni/Inibizioni dell'Algoritmo da comando operatore (DBA Struct MDFM: modulSetting)
+         I valori Possibili sono:
+         MDTP_MANUAL:    0
+         MDTP_APC:       1
+         MDTP_FEV:       2
+         MDTP_ACM:       3
+         MDTP_APC_ACM:   4
+         LOCKED:         5
+    -->
+    <MDFM__modulSetting>0</MDFM__modulSetting>
+
+    <!-- Volori di Symbol Rate (DBA Struct MDFM: symbolRate)
+         I valori Possibili sono:
+         30 MHz:                        0
+         15 MHz:                        1
+         7.5 MHz:                       2
+         3.75 MHz:                      3
+         2.5 MHz High Sensibility:      4
+    -->
+    <MDFM__symbolRate>2</MDFM__symbolRate>
+
+   <!-- Volori di Symbol Rate (DBA Struct MDFM: symbolRate)
+         I valori Possibili sono:
+         15728
+         31457
+         56623
+         83886
+         115343
+         136314
+         157286
+         178257
+    -->
+    <MDFM__maxBirate>178257</MDFM__maxBirate>
+    
+    <!-- Stati di della Funzionalita' Loop. L'Algoritmo lavora solo in assenza di Loop [LOOPS_DISABLED] (DBA Struct LOOP: LoopType)
+         I valori Possibili sono:
+         LOOPS_DISABLED:    0
+         TX_INT_LOOP: 		1
+         RX_INT_LOOP:		2
+         TX_AGGR_LOOP:		3
+         RX_AGGR_LOOP?		4
+         MODEM_BBTX_LOOP	5
+         MODEM_BBRX_LOOP	6
+         MODEM_IQ_CH1_LOOP	7
+         MODEM_IQ_CH2_LOOP	8
+         MODEM_IF_BITE_LOOP 9
+         MODEM_IF_DPD_LOOP	10
+         MODEM_RF_TX_LOOP	11
+         MODEM_RF_RX_LOOP	12         
+    -->
+    <LOOP__loopType>0</LOOP__loopType>
+
+    <!-- Misura di RSSI (espressa in millesimi di dBm) (DBA Struct NVST: navassaRSSIch2) -->
+    <NVST__navassaRSSIch2>77660</NVST__navassaRSSIch2>
+
+    <!-- Valore di stato di Misura di MER valida [Valore misura valida: 47 o 21 - altri valori indicano misura non valida]  (DBA Struct WFMD: DemodStatus) -->
+    <WFMD__demodStatus>47</WFMD__demodStatus>
+
+    <!-- Valore di Misura di MER (DBA Struct WFMD: merDemValue) -->
+    <WFMD__merDemValue>21</WFMD__merDemValue>
+
+    <!-- Valore di tempo di get di Misura di MER del Demodulatore espresso in Secondi (DBA Struct TMOU: toCreonicGetMeasures) -->
+    <TMOU__toCreonicGetMeasures>2</TMOU__toCreonicGetMeasures>
+
+	<!-- Valore di RX Frequency impostata -->
+	<WRFR__rxFequeVal>1111</WRFR__rxFequeVal>
+	
+	<!-- Valore di TX Frequency impostata -->
+	<WRFR__txFequeVal>2222</WRFR__txFequeVal>
+	
+	<!-- Valori di RX/TX Frequency per FEV -->
+	<SPCP__ch0RxFreqVal>1000</SPCP__ch0RxFreqVal>
+	<SPCP__ch0TxFreqVal>2000</SPCP__ch0TxFreqVal>
+	<SPCP__ch1RxFreqVal>1001</SPCP__ch1RxFreqVal>
+	<SPCP__ch1TxFreqVal>2001</SPCP__ch1TxFreqVal>
+	<SPCP__ch2RxFreqVal>3000</SPCP__ch2RxFreqVal>
+	<SPCP__ch2TxFreqVal>3001</SPCP__ch2TxFreqVal>
+	<SPCP__ch3RxFreqVal>4000</SPCP__ch3RxFreqVal>
+	<SPCP__ch3TxFreqVal>4001</SPCP__ch3TxFreqVal>
+	<SPCP__ch4RxFreqVal>5000</SPCP__ch4RxFreqVal>
+	<SPCP__ch4TxFreqVal>5001</SPCP__ch4TxFreqVal>
+	<SPCP__ch5RxFreqVal>6000</SPCP__ch5RxFreqVal>
+	<SPCP__ch5TxFreqVal>6001</SPCP__ch5TxFreqVal>
+	<SPCP__ch6RxFreqVal>7000</SPCP__ch6RxFreqVal>
+	<SPCP__ch6TxFreqVal>7001</SPCP__ch6TxFreqVal>
+	<SPCP__ch7RxFreqVal>8000</SPCP__ch7RxFreqVal>
+	<SPCP__ch7TxFreqVal>8001</SPCP__ch7TxFreqVal>
+	<SPCP__ch8RxFreqVal>9000</SPCP__ch8RxFreqVal>
+	<SPCP__ch8TxFreqVal>9001</SPCP__ch8TxFreqVal>	
+		
+	<!-- Valori di GNS -->
+	<GSND__Longitude>333</GSND__Longitude>
+	<GSND__Latitude>444</GSND__Latitude>
+	<GSND__Altitude>555</GSND__Altitude>
+	
+    <!-- Valore di EVT Initialization (true/false) -->
+    <EVT__initOn>false</EVT__initOn>
+
+    <!-- Valore di EVT Tuning (true/false) -->
+    <EVT__tuningOn>false</EVT__tuningOn>
+
+    <!-- Valore di EVT FEVSignal (true/false) -->
+    <EVT__fevSignal>false</EVT__fevSignal>
+</DLCTTestConfig>

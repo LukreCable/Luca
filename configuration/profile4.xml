@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Profile>
+	<ProfileName>SR 2.5 MHz - High Sensibility</ProfileName>
+	<SymbolRate>4</SymbolRate>
+	<RollOff>1</RollOff>
+	<FIRTx>4</FIRTx>
+	<FIRRx>7</FIRRx>
+	<MinimumTxPower>37</MinimumTxPower>
+	<ModulationList>
+		<Modulation>
+			<Name>QPSK 13/45</Name>
+			<LowerThreshold>0</LowerThreshold>
+			<UpperThreshold>28</UpperThreshold>
+			<OffsetToLowerThreshold>27</OffsetToLowerThreshold>
+			<Papr>4.8</Papr>
+			<Throughput>1048</Throughput>
+			<ModulationTableIndex>66</ModulationTableIndex>
+		</Modulation>
+	</ModulationList>
+</Profile>
